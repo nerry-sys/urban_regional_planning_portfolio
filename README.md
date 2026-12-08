@@ -34,18 +34,22 @@ Base map for Nairobi — urban structure, roads, land use and key features.
 #### 04. Menengai Geothermal Plant
 Infrastructure & utilities study — geothermal energy site, land use, environmental and settlement considerations.
 - Focus: Energy Infrastructure, Site Planning, Utilities
+- Tools: AutoCAD
 
 #### 05. Barakah Nuclear Plant
 Infrastructure & utilities study — nuclear energy facility, safety buffers, land use and infrastructure requirements.
 - Focus: Energy Infrastructure, Safety Zones, Utilities Planning
+- Tools: AutoCAD 
 
 #### 06. Mangla Dam
 Infrastructure & utilities study — dam infrastructure, water supply, land use and settlement impact.
 - Focus: Water Infrastructure, Utilities, Land Use Impact
+- Tools: AutoCAD
 
 #### 07. Ngong Hills Wind Farm
 Infrastructure & utilities study — wind energy site, land use, access and environmental considerations.
 - Focus: Renewable Energy, Site Planning, Utilities
+- Tools: AutoCAD
 
 ## 🎯 What I'm Working On Next
 Limuru Master Plan — land use, settlement growth, infrastructure & community facilities.
